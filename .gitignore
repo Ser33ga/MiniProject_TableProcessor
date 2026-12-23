@@ -1,0 +1,17 @@
+# Visual Studio
+.vs/
+*.vsidx
+*.suo
+*.user
+*.tlog
+*.log
+ipch/
+bin/
+obj/
+x64/
+Debug/
+Release/
+*.exe
+*.obj
+*.pdb
+*.ilk

@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="MiniProject_TableProcessor.vcxproj" Id="d6983a19-366f-4ef7-926d-fd3d04414a0e" />
+</Solution>
